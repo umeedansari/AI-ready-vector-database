@@ -8,3 +8,28 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Terraform local files
+*.tfstate
+*.tfstate.backup
+crash.log
+
+# Ignore the .terraform directory
+.terraform/
+
+# Optional: ignore override files
+*.tfvars
+*.tfvars.json
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+terraform\.terraform.lock.hcl
+
+# Other files
+.env
+bronze_documents.jsonl
+silver_chunks.jsonl
+vector_store
+
+terraform\terraform.tfstate.backup

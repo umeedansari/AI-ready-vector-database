@@ -1,5 +1,7 @@
+from rag_app.rag import ask
+
 def main():
-    print("Hello from vector-database!")
+    ask('Tell me about the movie Jawan')
 
 
 if __name__ == "__main__":
